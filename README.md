@@ -31,7 +31,7 @@ This project demonstrates CRUD operations, Context API for state management, and
 ## 📦 Installation & Setup
 
 ```bash
-git clone https://github.com/your-username/todo-app.git
-cd todo-app
+git clone https://github.com/priyankayadav131017/react-todo-app.git
+cd react-todo-app
 npm install
 npm run dev
